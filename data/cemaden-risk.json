@@ -1,10 +1,10 @@
 {
-  "source": "https://www.gov.br/cemaden/pt-br/assuntos/riscos-geo-hidrologicos/29-11-2026-previsao-de-riscos-geo-hidrologicos-1",
-  "generatedAt": "2026-11-29T13:01:42.583Z",
-  "validFor": "2026-11-29",
+  "source": "https://www.gov.br/cemaden/pt-br/assuntos/riscos-geo-hidrologicos/30-11-2026-previsao-de-riscos-geo-hidrologicos-1",
+  "generatedAt": "2026-11-30T13:02:05.258Z",
+  "validFor": "2026-11-30",
   "summaries": {
-    "hydrological": "Risco Hidrológico Região Sul: Rio Grande do Sul Considera-se MODERADA a possibilidade de ocorrência de eventos hidrológicos na Região Geográfica Intermediária de Uruguaiana (RS), devido à propagação de onda de cheia na bacia do Rio Uruguai e afluentes (Figura 1) . Região Sudeste: São Paulo, Rio de Janeiro e Minas Gerais Considera-se MODERADA a possibilidade de ocorrência de eventos hidrológicos nas Regiões Geográficas Intermediárias de São José dos Campos e São Paulo (SP), Volta Redonda-Barra Mansa, Rio de Janeiro e Petrópolis (RJ) e Juiz de Fora e Pouso Alegre (MG), devido ao acumulado prévio de precipitação e à previsão de pancadas de chuva, que podem ter intensidade moderada a forte, favorecendo a ocorrência de enxurradas urbanas, alagamentos em áreas rebaixadas e extravasamentos pontuais de córregos em locais com baixa eficiência do sistema de drenagem (Figura 1) . Figura 1 - Possibilidade de ocorrência de eventos hidrológicos em ao menos um município das Regiões Geográficas Intermediárias indicadas. Este mapa é elaborado por uma equipe multidisciplinar, levando em consideração os cenários de riscos hidrológicos atuais somados à previsão de chuva. ",
-    "geological": "Risco Geológico Região Sudeste: Minas Gerais, Rio de Janeiro e São Paulo Considera-se MODERADA a possibilidade de ocorrência de eventos de movimentos de massa nas Regiões Geográficas Intermediárias de Juiz de Fora, Pouso Alegre (MG), Petrópolis, Volta Redonda-Barra Mansa e Rio de Janeiro (RJ) e São José dos Campos (SP) ("
+    "hydrological": "Risco Hidrológico Região Sul: Rio Grande do Sul. Considera-se MODERADA a possibilidade de ocorrência de eventos hidrológicos na Região Geográfica Intermediária de Uruguaiana (RS), devido à propagação de onda de cheia na bacia do Rio Uruguai e afluentes (Figura 1) . Região Sudeste: São Paulo, Rio de Janeiro e Minas Gerais Considera-se ALTA a possibilidade de ocorrência de eventos hidrológicos na Região Geográfica Intermediária de Juiz de Fora (MG), devido a cheia observada no rio Paraibuna, resultante de acumulados prévios de precipitação, e à previsão de pancadas de chuva rápidas e isoladas, que podem ter intensidade moderada a forte, favorecendo a ocorrência de novos processos de enchente, enxurradas urbanas, alagamentos em áreas rebaixadas e extravasamentos pontuais de córregos em locais com baixa eficiência do sistema de drenagem (Figura 1) . Considera-se MODERADA a possibilidade de ocorrência de eventos hidrológicos nas Regiões Geográficas Intermediárias de São José dos Campos e Campinas (SP), Volta Redonda-Barra Mansa e Petrópolis (RJ) e Barbacena e Pouso Alegre (MG), devido ao acumulado prévio de precipitação e à previsão de pancadas de chuva rápidas e isoladas, que podem ter intensidade moderada, favorecendo a ocorrência de enxurradas urbanas, alagamentos em áreas rebaixadas e extravasamentos pontuais de córregos em locais com baixa eficiência do sistema de drenagem. Atenção para o litoral do Rio de Janeiro e São Paulo, devido a previsão de chuvas orográficas favorecidas pelo escoamento do vento. Figura 1 - Possibilidade de ocorrência de eventos hidrológicos em ao menos um município das Regiões Geográficas Intermediárias indicadas. Este mapa é elaborado por uma equipe multidisciplinar, levando em consideração os cenários de riscos hidrológicos atuais somados à previsão de chuva. ",
+    "geological": "Risco Geológico Região Sudeste: Minas Gerais, Rio de Janeiro e São Paulo Considera-se ALTA a possibilidade de ocorrência de eventos de movimentos de massa na Região Geográfica Intermediária de Juiz de Fora (MG) ("
   },
   "featureCollection": {
     "type": "FeatureCollection",
@@ -785,7 +785,7 @@
           "name": "São José dos Campos",
           "state": "SP",
           "riskType": "hydrological",
-          "level": "moderate"
+          "level": "high"
         }
       }
     ]
