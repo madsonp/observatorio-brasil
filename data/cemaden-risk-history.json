@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-11-30T13:02:05.268Z",
+  "updatedAt": "2026-12-01T13:04:06.386Z",
   "records": [
+    {
+      "source": "https://www.gov.br/cemaden/pt-br/assuntos/riscos-geo-hidrologicos/01-12-2026-previsao-de-riscos-geo-hidrologicos-2",
+      "generatedAt": "2026-12-01T13:04:06.376Z",
+      "validFor": "2026-12-01",
+      "summaries": {
+        "hydrological": "Risco Hidrológico Região Sul: Rio Grande do Sul. Considera-se MODERADA a possibilidade de ocorrência de eventos hidrológicos na Região Geográfica Intermediária de Uruguaiana (RS), devido à propagação de onda de cheia na bacia do Rio Uruguai e afluentes (Figura 1) . Também é MODERADA a possibilidade de ocorrência de eventos hidrológicos nas Regiões Geográficas Intermediárias de Santa Maria, Pelotas e Porto Alegre (RS), devido à previsão de chuva, que pode ocorrer na forma de pancadas com intensidade moderada a forte, somada aos acumulados prévios, favorecendo a ocorrência de enxurradas urbanas, alagamentos em áreas rebaixadas e extravasamentos de córregos e rios em bacias de pequeno porte (Figura 1) . Região Sudeste: São Paulo, Rio de Janeiro e Minas Gerais Considera-se MODERADA a possibilidade de ocorrência de eventos hidrológicos nas Regiões Geográficas Intermediárias de São José dos Campos (SP), Volta Redonda-Barra Mansa e Petrópolis (RJ) e Juiz de Fora e Pouso Alegre (MG), devido ao acumulado prévio de precipitação e à previsão de pancadas de chuva rápidas e isoladas, que podem ter intensidade moderada, favorecendo a ocorrência de enxurradas urbanas, alagamentos em áreas rebaixadas e extravasamentos pontuais de córregos em locais com baixa eficiência do sistema de drenagem. Figura 1 - Possibilidade de ocorrência de eventos hidrológicos em ao menos um município das Regiões Geográficas Intermediárias indicadas. Este mapa é elaborado por uma equipe multidisciplinar, levando em consideração os cenários de riscos hidrológicos atuais somados à previsão de chuva. ",
+        "geological": "Risco Geológico Região Sudeste: Minas Gerais e Rio de Janeiro Considera-se MODERADA a possibilidade de ocorrência de eventos de movimentos de massa nas Regiões Geográficas Intermediárias de Petrópolis, Rio de Janeiro, Volta Redonda - Barra Mansa/RJ e Juiz de Fora/MG ("
+      },
+      "featureCollection": {
+        "type": "FeatureCollection",
+        "features": []
+      }
+    },
     {
       "source": "https://www.gov.br/cemaden/pt-br/assuntos/riscos-geo-hidrologicos/30-11-2026-previsao-de-riscos-geo-hidrologicos-1",
       "generatedAt": "2026-11-30T13:02:05.258Z",
