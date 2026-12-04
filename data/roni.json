@@ -1,7 +1,7 @@
 {
   "source": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
   "reference": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/",
-  "generatedAt": "2026-12-02T13:03:35.924Z",
+  "generatedAt": "2026-12-04T13:01:44.376Z",
   "entries": [
     {
       "season": "DJF",
@@ -4607,6 +4607,11 @@
       "season": "ASO",
       "year": 2026,
       "anomaly": 2.01
+    },
+    {
+      "season": "SON",
+      "year": 2026,
+      "anomaly": 2.15
     }
   ]
 }
