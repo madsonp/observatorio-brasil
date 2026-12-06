@@ -1,7 +1,7 @@
 {
   "source": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
   "reference": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/",
-  "generatedAt": "2026-12-05T13:01:35.455Z",
+  "generatedAt": "2026-12-06T13:01:35.547Z",
   "entries": [
     {
       "season": "DJF",
