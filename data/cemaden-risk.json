@@ -1,10 +1,10 @@
 {
-  "source": "https://www.gov.br/cemaden/pt-br/assuntos/riscos-geo-hidrologicos/06-12-2026-previsao-de-riscos-geo-hidrologicos-1",
-  "generatedAt": "2026-12-06T13:01:43.547Z",
-  "validFor": "2026-12-06",
+  "source": "https://www.gov.br/cemaden/pt-br/assuntos/riscos-geo-hidrologicos/07-12-2026-previsao-de-riscos-geo-hidrologicos-1",
+  "generatedAt": "2026-12-07T13:02:04.535Z",
+  "validFor": "2026-12-07",
   "summaries": {
-    "hydrological": "Risco Hidrológico Região Sudeste: São Paulo Considera-se MODERADA a possibilidade de ocorrência de eventos hidrológicos nas Regiões Geográficas Intermediárias de Araraquara, Bauru, Campinas, São Paulo e Sorocaba (SP) (Figura 1 - em amarelo), devido à previsão de pancadas de chuva isoladas, que podem ter intensidade moderada a forte, favorecendo a ocorrência de enxurradas urbanas, alagamentos em áreas rebaixadas e extravasamentos pontuais de córregos em locais com baixa eficiência do sistema de drenagem. Figura 1 - Possibilidade de ocorrência de eventos hidrológicos em ao menos um município das Regiões Geográficas Intermediárias indicadas. Este mapa é elaborado por uma equipe multidisciplinar, levando em consideração os cenários de riscos hidrológicos atuais somados à previsão de chuva. ",
-    "geological": "Risco Geológico Região Sudeste: São Paulo e Minas Gerais Considera-se MODERADA a possibilidade de ocorrência de eventos de movimentos de massa nas Regiões Geográficas Intermediárias de São Paulo, Sorocaba, São José dos Campos e Campinas (SP); Juiz de Fora (MG) ("
+    "hydrological": "Risco Hidrológico Região Sudeste: São Paulo e Minas Gerais Considera-se MODERADA a possibilidade de ocorrência de eventos hidrológicos nas Regiões Geográficas Intermediárias de Ribeirão Preto, Presidente Prudente, Araraquara, Marília, Bauru e Campinas (SP); e Pouso Alegre (MG) (Figura 1 - em amarelo) , devido à previsão de pancadas de chuva isoladas, que podem ter intensidade moderada a forte, favorecendo a ocorrência de enxurradas urbanas, alagamentos em áreas rebaixadas e extravasamentos pontuais de córregos em locais com baixa eficiência do sistema de drenagem. Figura 1 - Possibilidade de ocorrência de eventos hidrológicos em ao menos um município das Regiões Geográficas Intermediárias indicadas. Este mapa é elaborado por uma equipe multidisciplinar, levando em consideração os cenários de riscos hidrológicos atuais somados à previsão de chuva. ",
+    "geological": "Risco Geológico Região Norte: Amazonas Considera-se MODERADA a possibilidade de ocorrência de eventos de movimentos de massa na Região Geográfica Intermediária de Manaus, com especial atenção para a Região Imediata homônima ("
   },
   "featureCollection": {
     "type": "FeatureCollection",
